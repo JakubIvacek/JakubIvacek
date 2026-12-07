@@ -20,9 +20,9 @@ First author, with a FIIT STU team led by doc. Ing. Ivan Homoliak, Ph.D. I worke
 
 | Project | What it does | Stack | Live |
 |---|---|---|---|
-| [Stride](https://github.com/JakubIvacek/Stride) | Weekly planner PWA with drag-and-drop, stats heatmap, Google sign-in, offline mode, 7 languages | Vue 3, TypeScript, Supabase | [Open app](https://stride-by-keno.vercel.app) |
-| [Dota Stats](https://github.com/JakubIvacek/Dota_app) | Dota 2 match and hero stats from the OpenDota API | Vue 3, TypeScript | [Open app](https://dota-stats-by-keno.vercel.app) |
-| [Steam Inventory Value](https://github.com/JakubIvacek/SteamInventoryValue) | Prices CS2, Dota 2, TF2 and Rust inventories | Vue 3, TypeScript, Supabase, PostgreSQL | [Open app](https://steam-inventory-value.vercel.app) |
+| [Stride](https://github.com/JakubIvacek/Stride) | Weekly planner PWA with drag-and-drop, stats heatmap, Google sign-in, offline mode, 7 languages | Vue 3, TypeScript, Supabase | [Open&nbsp;app](https://stride-by-keno.vercel.app) |
+| [Dota Stats](https://github.com/JakubIvacek/dota-stats) | Dota 2 match and hero stats from the OpenDota API | Vue 3, TypeScript | [Open&nbsp;app](https://dota-stats-by-keno.vercel.app) |
+| [Steam Inventory Value](https://github.com/JakubIvacek/SteamInventoryValue) | Prices CS2, Dota 2, TF2 and Rust inventories | Vue 3, TypeScript, Supabase, PostgreSQL | [Open&nbsp;app](https://steam-inventory-value.vercel.app) |
 
 ### AI tooling
 

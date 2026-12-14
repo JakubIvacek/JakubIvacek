@@ -22,6 +22,7 @@ First author, with a FIIT STU team led by doc. Ing. Ivan Homoliak, Ph.D. I worke
 |---|---|---|---|
 | [Stride](https://github.com/JakubIvacek/Stride) | Weekly planner PWA with drag-and-drop, stats heatmap, Google sign-in, offline mode, 7 languages | Vue 3, TypeScript, Supabase | [Open&nbsp;app](https://stride-by-keno.vercel.app) |
 | [Dota Stats](https://github.com/JakubIvacek/dota-stats) | Dota 2 match and hero stats from the OpenDota API | Vue 3, TypeScript | [Open&nbsp;app](https://dota-stats-by-keno.vercel.app) |
+| [Deadlock Stats](https://github.com/JakubIvacek/deadlock-stats) | Deadlock hero tier list, item and community builds with in-game style tooltips, player profiles and leaderboards | Vue 3, TypeScript, Vercel Functions | [Open&nbsp;app](https://deadlock-stats-bykeno.vercel.app) |
 | [Steam Inventory Value](https://github.com/JakubIvacek/SteamInventoryValue) | Prices CS2, Dota 2, TF2 and Rust inventories | Vue 3, TypeScript, Supabase, PostgreSQL | [Open&nbsp;app](https://steam-inventory-value.vercel.app) |
 
 ### AI tooling
